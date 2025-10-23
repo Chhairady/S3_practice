@@ -1,0 +1,61 @@
+body{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  height: 50vh;
+}
+.card{
+  width: 600px;
+  height: 700px;
+  background-color: white;
+  border: 2px solid blue;
+  padding: 20px;
+  border-radius: 15px;
+
+}
+.profile{
+  margin-top: 30px;
+  text-align: center;
+}
+.profile img{
+  width: 200px;
+  height:200px ;
+  border-radius: 50%;
+}
+h2 p{
+  text-align: center;
+  line-height: -40px;
+}
+.menu{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+.menu .menu-1 h3{
+  line-height:25px ;
+  font-size: medium;
+  font-weight: 100;
+}
+.photo{
+  margin-top: 30px;
+  text-align: center;
+}
+.photo img{
+  width: 50px;
+  height:50px ;
+  border-radius: 50%;
+
+}
+
+button{
+  padding: 20px;
+  background-color:rgba(0, 0, 0, 0.436);
+  border-radius: 100px;
+  color: white;
+  border: 3px solid grey;
+  margin: 30px;
+}
+button:hover{
+  background-color:gray;
+  border: 3px solid black;
+}

@@ -1,0 +1,11 @@
+/* TODO */
+button{
+    background-color:palevioletred;
+    border-radius: 10px;
+    color: white;
+    border: 3px solid rgba(255, 20, 145, 0.893);
+}
+button:hover{
+    background-color: darkorchid;
+    border: 3px solid darkmagenta
+}
